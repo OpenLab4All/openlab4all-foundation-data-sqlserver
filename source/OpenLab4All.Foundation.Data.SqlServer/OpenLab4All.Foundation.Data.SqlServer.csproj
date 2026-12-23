@@ -1,0 +1,43 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <Nullable>enable</Nullable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+
+    <PackageId>$(AssemblyName)</PackageId>
+    <Title>$(AssemblyName)</Title>
+    <Authors>OpenLab4All</Authors>
+    <Company>OpenLab4All</Company>
+    <VersionPrefix>2.$([System.DateTime]::Now.ToString("yy.MM.dd"))</VersionPrefix>
+    <Copyright>$(Authors) © $([System.DateTime]::Now.ToString("yyyy"))</Copyright>
+    <Description>SQL Server provider for OpenLab4All.Foundation.Data 2 with Microsoft.Data.SqlClient 8. Modern .NET applications require .NET 10 or later.</Description>
+
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+
+    <RepositoryUrl>https://github.com/OpenLab4All/openlab4all-foundation-data-sqlserver</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>icon.png</PackageIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="OpenLab4All.Foundation.Data.SqlServer.Tests" />
+    <None Include="icon.png" Pack="true" PackagePath="" />
+    <None Update="README.md;README.es.md;USAGE.md;USAGE.es.md" Pack="true" PackagePath="" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="8.0.0" />
+    <PackageReference Include="OpenLab4All.Foundation.Data" Version="2.26.12.23" />
+
+    <!-- SqlClient 8.0.0 requests 10.0.15 (GHSA-jhxf-6qff-p2jg and GHSA-mr7c-36pq-2g89). -->
+    <PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
+    <PackageReference Include="System.Text.Json" Version="10.0.16" />
+  </ItemGroup>
+
+</Project>
