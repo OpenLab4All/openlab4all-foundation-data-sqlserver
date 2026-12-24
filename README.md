@@ -19,6 +19,10 @@ dotnet test source/OpenLab4All.Foundation.Data.SqlServer.sln -c Release --no-bui
 
 The build creates a local NuGet package in `source/OpenLab4All.Foundation.Data.SqlServer/bin/Release/`. The DLL and its IntelliSense XML file are in `netstandard2.1/` below that directory.
 
+## Package version
+
+The build uses the local date and a revision, in the form `2.yy.Mdd.revision`. For example, the first build on December 23, 2026 is `2.26.1223.1`. The month has no leading zero and the day always has two digits. The revision defaults to `1`. For another release on the same date, pass `-p:ReleaseRevision=2` to the build and publish commands. Use the same revision for both commands.
+
 ## Run the SQL Server tests
 
 1. Provide an **existing, empty user database** reserved for tests. The login needs permission to connect, create a schema, create and use tables and procedures, and remove those objects.

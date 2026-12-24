@@ -1,6 +1,6 @@
 # OpenLab4All.Foundation.Data.SqlServer
 
-**English** · [Español](https://github.com/OpenLab4All/openlab4all-foundation-data-sqlserver/blob/main/source/OpenLab4All.Foundation.Data.SqlServer/README.es.md) · [Integration guide](https://github.com/OpenLab4All/openlab4all-foundation-data-sqlserver/blob/main/source/OpenLab4All.Foundation.Data.SqlServer/USAGE.md)
+**English** · [Español](https://github.com/OpenLab4All/openlab4all-foundation-data-sqlserver/blob/v2.26.1223.1/source/OpenLab4All.Foundation.Data.SqlServer/README.es.md) · [Integration guide](https://github.com/OpenLab4All/openlab4all-foundation-data-sqlserver/blob/v2.26.1223.1/source/OpenLab4All.Foundation.Data.SqlServer/USAGE.md)
 
 Use SQL Server through Foundation.Data 2.x. `SqlDataAccess` executes parameterized SQL and stored procedures, returns Core results and supports live readers and local transactions. `SqlServerConnectionString` configures the driver.
 
@@ -11,10 +11,10 @@ The library targets **.NET Standard 2.1**. For modern .NET applications, [Micros
 Run this command from the application directory with a package source that contains the provider. Replace the example version with your chosen 2.x version.
 
 ```sh
-dotnet add package OpenLab4All.Foundation.Data.SqlServer --version 2.26.12.23
+dotnet add package OpenLab4All.Foundation.Data.SqlServer --version 2.26.1223.1
 ```
 
-For a local build, add the folder containing the generated `.nupkg` to your package sources. Keep NuGet.org or an equivalent feed available for dependencies, including `OpenLab4All.Foundation.Data` 2.26.12.23 and `Microsoft.Data.SqlClient` 8.0.0.
+For a local build, add the folder containing the generated `.nupkg` to your package sources. Keep NuGet.org or an equivalent feed available for dependencies, including `OpenLab4All.Foundation.Data` 2.26.1223.1 and `Microsoft.Data.SqlClient` 8.0.0.
 
 ## Quick start
 
@@ -63,10 +63,10 @@ The application chooses the configuration source. The test project's local confi
 | Write and inspect the reported row count | `ExecuteNonQueryAsync` |
 | Share one session across commands | `ITransactionalDataAccess.BeginTransactionAsync` |
 
-Synchronous counterparts are available. Check `Success` before reading `Data`. Pass the caller's token to asynchronous operations. The [integration guide](https://github.com/OpenLab4All/openlab4all-foundation-data-sqlserver/blob/main/source/OpenLab4All.Foundation.Data.SqlServer/USAGE.md) covers transaction completion, cancellation, output parameters and diagnostics.
+Synchronous counterparts are available. Check `Success` before reading `Data`. Pass the caller's token to asynchronous operations. The [integration guide](https://github.com/OpenLab4All/openlab4all-foundation-data-sqlserver/blob/v2.26.1223.1/source/OpenLab4All.Foundation.Data.SqlServer/USAGE.md) covers transaction completion, cancellation, output parameters and diagnostics.
 
 ## Documentation and license
 
-Online links follow the main branch. The installed package contains both README and USAGE language pairs at its root and a separate IntelliSense XML file beside the DLL.
+The documentation links point to tag `v2.26.1223.1`. The installed package contains both README and USAGE language pairs at its root and a separate IntelliSense XML file beside the DLL.
 
-[Source](https://github.com/OpenLab4All/openlab4all-foundation-data-sqlserver) · [Build and test](https://github.com/OpenLab4All/openlab4all-foundation-data-sqlserver/blob/main/README.md) · [Apache License 2.0](https://github.com/OpenLab4All/openlab4all-foundation-data-sqlserver/blob/main/LICENSE)
+[Source](https://github.com/OpenLab4All/openlab4all-foundation-data-sqlserver) · [Build and test](https://github.com/OpenLab4All/openlab4all-foundation-data-sqlserver/blob/v2.26.1223.1/README.md) · [Apache License 2.0](https://github.com/OpenLab4All/openlab4all-foundation-data-sqlserver/blob/main/LICENSE)

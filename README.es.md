@@ -19,6 +19,10 @@ dotnet test source/OpenLab4All.Foundation.Data.SqlServer.sln -c Release --no-bui
 
 La compilación genera un paquete NuGet local en `source/OpenLab4All.Foundation.Data.SqlServer/bin/Release/`. La DLL y su archivo XML para IntelliSense se encuentran en el subdirectorio `netstandard2.1/`.
 
+## Versión del paquete
+
+La compilación utiliza la fecha local y una revisión con el formato `2.yy.Mdd.revisión`. Por ejemplo, la primera compilación del 23 de diciembre de 2026 genera `2.26.1223.1`. El mes se escribe sin cero inicial y el día siempre tiene dos dígitos. La revisión predeterminada es `1`. Para otra publicación en la misma fecha, agrega `-p:ReleaseRevision=2` a los comandos de compilación y publicación. Usa la misma revisión en ambos comandos.
+
 ## Ejecutar las pruebas de SQL Server
 
 1. Prepara una **base de datos de usuario existente y vacía**, dedicada a las pruebas. La cuenta necesita permisos para conectarse, crear un esquema, crear y utilizar tablas y procedimientos, y eliminar esos objetos.
